@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retrocade | Premium Gaming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Optional for icons -->
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header>
+            <div class="logo">Retrocade</div>
+            <div class="user-profile">
+                <!-- Placeholder for future user login -->
+            </div>
+        </header>
+
+        <!-- VIEW: Home / Gallery -->
+        <main id="home-view" class="fade-in">
+            <div class="search-bar" style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+                <input type="text" id="search-input" placeholder="Search games..." style="
+                    background: var(--bg-panel); 
+                    border: 1px solid var(--glass-border); 
+                    padding: 0.8rem 1.2rem; 
+                    border-radius: 12px; 
+                    color: white; 
+                    width: 100%; 
+                    font-family: inherit;">
+            </div>
+
+            <div id="games-grid" class="game-grid">
+                <!-- Game Cards will be injected here by script.js -->
+            </div>
+        </main>
+
+        <!-- VIEW: Active Game -->
+        <main id="game-view" class="hidden fade-in">
+            <div class="game-header">
+                <button id="btn-back" class="btn-back">
+                    <span>←</span> Back to Arcade
+                </button>
+                <h2 id="active-game-title" style="margin-left: 1.5rem;">Game Title</h2>
+            </div>
+
+            <div id="active-game-container">
+                <!-- Canvas or Game Elements will be injected here -->
+            </div>
+
+            <div id="game-controls"
+                style="margin-top: 1rem; display: flex; justify-content: space-between; color: var(--text-muted); font-size: 0.9rem;">
+                <span id="game-instructions">Use Arrow Keys to Play</span>
+                <span id="game-score">Score: 0</span>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="games.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
